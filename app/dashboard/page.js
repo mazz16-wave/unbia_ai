@@ -136,7 +136,7 @@ export default function DashboardOverview() {
             ) : (
               <div className="flex flex-col items-center justify-center h-[70%] text-center">
                 <CheckCircle className="text-green-400 mb-4" size={48} />
-                <p className="text-gray-300">Your model's Disparate Impact Ratio is within acceptable limits (>0.8). Continue monitoring for fairness drift.</p>
+                <p className="text-gray-300">Your model's Disparate Impact Ratio is within acceptable limits (&gt;0.8). Continue monitoring for fairness drift.</p>
               </div>
             )}
           </GlassCard>
